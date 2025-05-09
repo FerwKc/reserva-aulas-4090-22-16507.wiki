@@ -2,7 +2,7 @@
 
 ## Diagrama de Casos de Uso
 
-![Casos de Uso](https://github.com/FerwKc/reserva-aulas/blob/main/img/Diagrama_Casos_Uso.png?raw=true)
+![Diagrama de Casos de Uso](https://raw.githubusercontent.com/ferwkc/reserva-aulas/main/img/Diagrama%20Casos%20de%20Uso.png)
 
 Este diagrama muestra las interacciones entre los actores del sistema (alumo y administrador) y las funcionalidades principales del sistema de reservas
 
